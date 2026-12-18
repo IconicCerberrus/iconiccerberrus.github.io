@@ -1,0 +1,175 @@
+[
+  {
+    "id": "innogen",
+    "name": "InnoGen",
+    "color": "#b8c6f5",
+    "stack": "React · TypeScript · TanStack Query",
+    "url": "#sample",
+    "en": {
+      "category": "Innovation management",
+      "label": "Interactive demo ↗",
+      "alt": "InnoGen preview",
+      "summary": "Built proposal submission and review screens, with controls that reflect each person’s permissions.",
+      "action": "Try demo ↓",
+      "contribution": "After an edit, the project list updated but the dashboard still showed old totals. I refreshed the related queries after a successful save so both views showed the same figures.",
+      "demoTitle": "Interactive example",
+      "instructions": "Approve a proposal and watch both counts change. The preview and demo are independent illustrations with fictional data. Changes last only until reload."
+    },
+    "fa": {
+      "category": "مدیریت نوآوری",
+      "label": "دموی تعاملی ↗",
+      "alt": "InnoGen پیش‌نمایش",
+      "summary": "فرم ثبت پیشنهاد و صفحهٔ بررسی مدیران را ساختم و امکان ویرایش را با سطح دسترسی کاربران هماهنگ کردم.",
+      "action": "امتحان دمو ↓",
+      "contribution": "بعد از ویرایش پروژه، فهرست به‌روز می‌شد اما آمار داشبورد قدیمی می‌ماند. پس از ذخیرهٔ موفق، داده‌های مرتبط را دوباره دریافت کردم تا هر دو نما اعداد یکسانی نشان دهند.",
+      "demoTitle": "نمونهٔ تعاملی",
+      "instructions": "پیشنهادی را تأیید کنید تا تعداد پیشنهادهای در حال بررسی و تأییدشده تغییر کند. تصویر و دمو با داده‌های ساختگی و مستقل از سامانهٔ اصلی ساخته شده‌اند. تغییرات با بارگذاری مجدد پاک می‌شوند."
+    }
+  },
+  {
+    "id": "ampreply",
+    "name": "Ampreply",
+    "color": "#bab2e9",
+    "stack": "Next.js · TypeScript · Tailwind CSS",
+    "url": "https://ampreply.com/",
+    "en": {
+      "category": "Academic search and outreach",
+      "label": "Case study ↗",
+      "alt": "Ampreply preview",
+      "summary": "Developed search and profile interfaces for students looking for research supervisors in a four-person team.",
+      "action": "Visit website ↗",
+      "contribution": "I worked on the responsive landing page and university views. The interface connects a research topic to matching profiles and lets students review an email draft before they send it themselves."
+    },
+    "fa": {
+      "category": "جست‌وجوی موقعیت‌های دانشگاهی",
+      "label": "معرفی پروژه ↗",
+      "alt": "Ampreply پیش‌نمایش",
+      "summary": "در تیمی چهارنفره رابط جست‌وجو و پروفایل استادان را برای متقاضیان تحصیلات تکمیلی توسعه دادم.",
+      "action": "مشاهدهٔ سایت ↗",
+      "contribution": "روی صفحهٔ معرفی و نمایش دانشگاه‌ها در موبایل و دسکتاپ کار کردم. کاربر از موضوع پژوهش به پروفایل استاد می‌رسد و پیش‌نویس ایمیل را پیش از ارسال شخصی مرور می‌کند."
+    }
+  },
+  {
+    "id": "innotech",
+    "name": "InnoTech",
+    "color": "#d5cbc2",
+    "stack": "React · WordPress · REST API",
+    "url": "https://innotech.global/",
+    "en": {
+      "category": "Multilingual corporate website",
+      "label": "Case study ↗",
+      "alt": "InnoTech preview",
+      "summary": "Connected English, Arabic and Turkish pages to WordPress and adapted navigation for right-to-left reading.",
+      "action": "Visit website ↗",
+      "contribution": "I separated content from layout so the same page components could display translated articles. Switching to Arabic also changes navigation direction and text alignment."
+    },
+    "fa": {
+      "category": "وب‌سایت شرکتی چندزبانه",
+      "label": "معرفی پروژه ↗",
+      "alt": "InnoTech پیش‌نمایش",
+      "summary": "صفحات انگلیسی، عربی و ترکی را به وردپرس متصل کردم و منوها را برای خواندن از راست به چپ تطبیق دادم.",
+      "action": "مشاهدهٔ سایت ↗",
+      "contribution": "محتوا را از چیدمان جدا کردم تا یک مجموعه کامپوننت، نسخه‌های ترجمه‌شدهٔ مقاله‌ها را نمایش دهد. با انتخاب عربی، جهت منو و تراز نوشته‌ها هم تغییر می‌کند."
+    }
+  },
+  {
+    "id": "inlearn",
+    "name": "INLEARN",
+    "color": "#abd9ca",
+    "stack": "React · Strapi · REST API",
+    "url": "#sample",
+    "en": {
+      "category": "Learning platform",
+      "label": "Interactive demo ↗",
+      "alt": "INLEARN preview",
+      "summary": "Built the course catalogue, basket and learner dashboard with course content from Strapi.",
+      "action": "Explore courses ↓",
+      "contribution": "The course list and detail pages share a content source. I worked on the path from browsing courses to adding one to the basket. Try the sample catalogue below.",
+      "demoTitle": "Interactive course catalogue",
+      "instructions": "This portfolio demo uses fictional courses. You can filter the list, open a syllabus and edit your basket. No account or payment is required. Reloading clears your selections."
+    },
+    "fa": {
+      "category": "سامانهٔ آموزش آنلاین",
+      "label": "دموی تعاملی ↗",
+      "alt": "INLEARN پیش‌نمایش",
+      "summary": "فهرست دوره‌ها، سبد خرید و داشبورد فراگیر را ساختم و محتوای دوره‌ها را از استرپی گرفتم.",
+      "action": "مشاهدهٔ دوره‌ها ↓",
+      "contribution": "فهرست و صفحهٔ جزئیات دوره از یک منبع محتوا استفاده می‌کنند. مسیر انتخاب دوره تا افزودن به سبد را پیاده کردم. می‌توانید فهرست نمونه را پایین همین صفحه امتحان کنید.",
+      "demoTitle": "دموی تعاملی دوره‌ها",
+      "instructions": "در این دمو می‌توانید دوره‌های نمونه را فیلتر کنید، سرفصل‌ها را ببینید و سبد خرید را تغییر دهید. اطلاعات به سرور ارسال نمی‌شود و با بارگذاری مجدد انتخاب‌ها پاک می‌شوند."
+    }
+  },
+  {
+    "id": "recipe",
+    "name": "Recipe Management",
+    "color": "#f3c293",
+    "stack": "React · TypeScript · Vite",
+    "url": "#sample",
+    "en": {
+      "category": "Production and quality control",
+      "label": "Interactive demo ↗",
+      "alt": "Recipe Management preview",
+      "summary": "Built formulation and batch entry forms alongside quality reports for production managers.",
+      "action": "Try demo ↓",
+      "contribution": "The interface separates a reusable formula from the individual batches produced from it. I worked on the forms and reporting views so users could follow a batch through quality review.",
+      "demoTitle": "Interactive example",
+      "instructions": "Move the slider to scale the three components. The preview and demo are independent illustrations with fictional data. Changes last only until reload."
+    },
+    "fa": {
+      "category": "مدیریت فرمول و تولید",
+      "label": "دموی تعاملی ↗",
+      "alt": "Recipe Management پیش‌نمایش",
+      "summary": "فرم‌های ثبت فرمول و سری تولید و گزارش‌های کنترل کیفیت را برای مدیران تولید پیاده کردم.",
+      "action": "امتحان دمو ↓",
+      "contribution": "در رابط کاربری، فرمول پایه از سری‌های تولید مرتبط با آن جداست. فرم‌ها و صفحات گزارش را طوری پیاده کردم که کاربر بتواند وضعیت هر سری را تا بررسی کیفیت دنبال کند.",
+      "demoTitle": "نمونهٔ تعاملی",
+      "instructions": "لغزنده را جابه‌جا کنید تا مقدار هر سه جزء تغییر کند. تصویر و دمو با داده‌های ساختگی و مستقل از سامانهٔ اصلی ساخته شده‌اند. تغییرات با بارگذاری مجدد پاک می‌شوند."
+    }
+  },
+  {
+    "id": "nylonium",
+    "name": "Nylonium",
+    "color": "#afe0d3",
+    "stack": "React · Vite · Node.js",
+    "url": "https://iconiccerberrus.github.io/Nylonium/",
+    "en": {
+      "category": "Industrial product catalogue",
+      "label": "Case study ↗",
+      "alt": "Nylonium preview",
+      "summary": "Designed and launched a Persian catalogue with 147 pages generated from shared content and templates.",
+      "action": "Visit website ↗",
+      "contribution": "I automated page generation at build time. Product details live in a shared dataset, so updating a specification does not require editing each HTML page separately."
+    },
+    "fa": {
+      "category": "کاتالوگ محصولات صنعتی",
+      "label": "معرفی پروژه ↗",
+      "alt": "Nylonium پیش‌نمایش",
+      "summary": "کاتالوگ فارسی محصولات صنعتی را طراحی و منتشر کردم. ۱۴۷ صفحه از داده‌ها و قالب‌های مشترک تولید می‌شوند.",
+      "action": "مشاهدهٔ سایت ↗",
+      "contribution": "تولید صفحه‌ها را هنگام ساخت سایت خودکار کردم. مشخصات هر محصول در منبع دادهٔ مشترک نگهداری می‌شود و برای تغییر آن نیازی به ویرایش جداگانهٔ فایل‌های صفحات نیست."
+    }
+  },
+  {
+    "id": "fara",
+    "name": "FARA 3D",
+    "color": "#aac2b9",
+    "stack": "React · Three.js · WebGL",
+    "url": "https://rdfco.github.io/",
+    "en": {
+      "category": "Interactive 3D website",
+      "label": "Case study ↗",
+      "alt": "FARA 3D preview",
+      "summary": "Connected React navigation, scrolling and loading states to an existing WebGL scene.",
+      "action": "Visit website ↗",
+      "contribution": "My work focused on the interface around the 3D scene. I coordinated route changes with scene readiness so the menu, page content and camera transitions could work together."
+    },
+    "fa": {
+      "category": "وب‌سایت سه‌بعدی تعاملی",
+      "label": "معرفی پروژه ↗",
+      "alt": "FARA 3D پیش‌نمایش",
+      "summary": "ناوبری، اسکرول و وضعیت بارگذاری رابط ری‌اکت را با صحنهٔ سه‌بعدی موجود هماهنگ کردم.",
+      "action": "مشاهدهٔ سایت ↗",
+      "contribution": "مسئولیت من رابط کاربری پیرامون صحنهٔ سه‌بعدی بود. تغییر مسیر را با آماده‌شدن صحنه هماهنگ کردم تا منو، محتوای صفحه و حرکت دوربین با هم کار کنند."
+    }
+  }
+]

@@ -1,0 +1,86 @@
+@font-face {
+  font-family: Vazir;
+  src: url(../fonts/fa.woff2);
+  font-display: swap;
+  font-weight: 100 900;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: #f8f7f3;
+  color: #171c21;
+  font:
+    17px/1.6 Arial,
+    sans-serif;
+  --red: #b83816;
+}
+html[lang="fa"] {
+  font-family: Vazir, Arial;
+  line-height: 1.95;
+}
+body {
+  max-width: 1220px;
+  margin: auto;
+  padding: 0 4%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--red);
+}
+nav,
+footer,
+.demo-row,
+.top,
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+nav {
+  padding: 25px 0;
+  border-bottom: 1px solid #cccac3;
+  font-size: 0.92rem;
+  font-weight: bold;
+}
+.brand {
+  margin-inline-end: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.mark {
+  background: #171c21;
+  color: white;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font: bold 18px Arial;
+  letter-spacing: -1px;
+}
+.lang {
+  border: 1px solid #b1b2ac;
+  border-radius: 30px;
+  padding: 4px 15px;
+  font-family: Vazir, Arial;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 4px;
+}
+body {
+  overflow-wrap: break-word;
+}
+.hero > * {
+  min-width: 0;
+}
