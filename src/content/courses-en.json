@@ -1,0 +1,26 @@
+[
+  {
+    "id": "01",
+    "title": "Technology roadmaps",
+    "category": "Strategy",
+    "hours": 4,
+    "description": "Compare technology options and turn a business objective into a roadmap.",
+    "steps": ["Define your objective", "Compare alternatives", "Map milestones"]
+  },
+  {
+    "id": "02",
+    "title": "Designing a learning experience",
+    "category": "Design",
+    "hours": 3,
+    "description": "Plan an online lesson around the needs of a specific audience.",
+    "steps": ["Identify learners", "Storyboarding", "Collect feedback"]
+  },
+  {
+    "id": "03",
+    "title": "Innovation portfolios",
+    "category": "Strategy",
+    "hours": 6,
+    "description": "Build a balanced project portfolio and review competing proposals.",
+    "steps": ["Project selection", "Evaluate risks", "Portfolio review"]
+  }
+]

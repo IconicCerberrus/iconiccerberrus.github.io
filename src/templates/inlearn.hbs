@@ -1,0 +1,42 @@
+<section class="demo academy" id="sample">
+  <div class="demo-row">
+    <strong dir="ltr">◒ INLEARN Academy</strong>
+    <button data-view="basket">{{ui.academy.basket}} (<span id="count">0</span>)</button>
+  </div>
+  <div id="catalog" data-panel>
+    <h3 tabindex="-1">{{ui.academy.explore}}</h3>
+    <div class="filters">
+      <button data-filter="" aria-pressed="true">{{ui.academy.all}}</button>
+      {{#each categories}}<button data-filter="{{this}}" aria-pressed="false">{{this}}</button>{{/each}}
+    </div>
+    {{#each courses}}
+      <div class="demo-row item" data-category="{{category}}">
+        <div><small>{{category}} · {{hours}} {{../ui.academy.hours}}</small><br><b>{{title}}</b></div>
+        <button data-view="course-{{id}}">{{../ui.academy.details}}</button>
+      </div>
+    {{/each}}
+  </div>
+  {{#each courses}}
+    <div id="course-{{id}}" data-panel hidden>
+      <h3 tabindex="-1">{{title}}</h3>
+      <p>{{description}}</p>
+      <ol>{{#each steps}}<li>{{this}}</li>{{/each}}</ol>
+      <div class="demo-row">
+        <button data-view="catalog">{{../ui.academy.courses}}</button>
+        <button data-add="{{id}}">{{../ui.academy.add}}</button>
+        <button data-view="basket" data-added="{{id}}" hidden>{{../ui.academy.view}}</button>
+      </div>
+    </div>
+  {{/each}}
+  <div id="basket" data-panel hidden>
+    <h3 tabindex="-1">{{ui.academy.yourBasket}}</h3>
+    {{#each courses}}
+      <div class="demo-row item" data-course="{{id}}" data-hours="{{hours}}" hidden>
+        {{title}}<button data-remove="{{id}}">{{../ui.academy.remove}}</button>
+      </div>
+    {{/each}}
+    <p id="empty">{{ui.academy.empty}}</p>
+    <p id="duration" hidden>{{ui.academy.total}} <span id="hours"></span> {{ui.academy.hours}}</p>
+    <button data-view="catalog">{{ui.academy.browse}}</button>
+  </div>
+</section>

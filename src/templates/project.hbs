@@ -1,0 +1,23 @@
+<article class="case">
+  <div class="eyebrow">{{project.category}}</div>
+  <h1><bdi>{{project.name}}</bdi></h1>
+  <p class="desc">{{project.summary}}</p>
+  <div class="links">
+    <a class="button" href="{{project.url}}">{{project.action}}</a>
+    <bdi>{{project.stack}}</bdi>
+  </div>
+  {{> cover project lazy=false}}
+  <div class="copy">
+    <h2>{{ui.contribution}}</h2>
+    <p>{{project.contribution}}</p>
+    {{#if project.demo}}
+      <h2>{{project.demoTitle}}</h2>
+      <p>{{project.instructions}}</p>
+      {{> (lookup project "id")}}
+    {{/if}}
+  </div>
+  <div class="top">
+    <a class="under" href="{{home}}#work">{{ui.all}}</a>
+    <a class="under" href="{{next.href}}">{{ui.next}} · <bdi>{{next.name}}</bdi> ↗</a>
+  </div>
+</article>

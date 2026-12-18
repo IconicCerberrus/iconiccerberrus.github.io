@@ -1,0 +1,99 @@
+.demo {
+  padding: 32px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid #dfe4eb;
+  color: #172444;
+  max-width: 840px;
+  margin: 25px auto;
+  line-height: 1.6;
+}
+.demo small {
+  color: #365578;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 22px;
+}
+.stats div {
+  padding: 18px;
+  background: #eef3ff;
+  border-radius: 12px;
+}
+.stats b {
+  display: block;
+  font-size: 2rem;
+}
+.meter {
+  height: 10px;
+  background: #e2e8f4;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 22px 0;
+}
+.meter div {
+  background: #4860cf;
+  height: 100%;
+}
+.mix {
+  background: linear-gradient(90deg, #403693 50%, #e35e36 50% 80%, #ffc26c 80%);
+}
+.demo input {
+  width: 100%;
+  accent-color: #403693;
+}
+.demo h3 {
+  margin: 18px 0;
+}
+.demo button {
+  cursor: pointer;
+  border: none;
+  background: #354dba;
+  font: inherit;
+  padding: 5px 16px;
+  font-size: 0.88rem;
+}
+.demo button.ok,
+#reset {
+  background: #e2f5ee;
+  color: #165643;
+}
+.item {
+  padding: 14px 0;
+  border-top: 1px solid #e4e6ec;
+}
+.demo strong {
+  font-size: 1.18rem;
+}
+.academy {
+  color: #121e1b;
+  scroll-margin-top: 24px;
+}
+.academy button {
+  background: #121e1b;
+}
+.academy button:hover,
+.academy [aria-pressed="true"] {
+  background: #08744b;
+}
+.academy small,
+.academy strong {
+  color: #08744b;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+.academy ol {
+  margin: 22px 0;
+}
+.academy .item {
+  gap: 16px;
+}
+.academy .item b {
+  overflow-wrap: anywhere;
+}
