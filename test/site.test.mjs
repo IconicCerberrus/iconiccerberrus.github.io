@@ -1,42 +1,57 @@
-import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, existsSync, readdirSync } from "node:fs";
-const read = (path) => readFileSync(path, "utf8");
-const projects = JSON.parse(read("src/content/projects.json"));
-const pages = readdirSync("dist").filter((name) => name.endsWith(".html"));
-test("one home and one page per project in each language", () => {
-  assert.equal(pages.length, 2 * (projects.length + 1));
-  for (const lang of ["en", "fa"]) {
-    const home = lang === "en" ? "index.html" : "fa.html";
-    const html = read("dist/" + home);
-    assert.equal(html.match(/class="card"/g).length, projects.length);
-    for (const { id, url } of projects) {
-      const link = id + "-" + lang + ".html";
-      assert.ok(html.includes('href="' + link + '"'));
-      const page = read("dist/" + link);
-      assert.ok(
-        page.includes(
-          'href="' + id + "-" + (lang === "en" ? "fa" : "en") + '.html"',
-        ),
-      );
-      assert.equal(page.includes('id="sample"'), url === "#sample");
-    }
+import { test } from "node:test";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { join } from "node:path";
+const read = (file) => readFileSync(join("dist", file), "utf8");
+const projects = JSON.parse(readFileSync("src/content/projects.json", "utf8"));
+const routes = [
+  "index",
+  "work",
+  "playground",
+  "skills",
+  "about",
+  ...projects.map((p) => p.id + "-en"),
+].map((name) => name + ".html");
+test("Publish only the English portfolio", () => {
+  assert.deepEqual(
+    readdirSync("dist")
+      .filter((name) => name.endsWith(".html"))
+      .sort(),
+    routes.slice().sort(),
+  );
+  assert.equal(
+    Buffer.compare(
+      readFileSync("public/Bardiya-Amiri-EN.pdf"),
+      readFileSync("dist/Bardiya-Amiri-EN.pdf"),
+    ),
+    0,
+  );
+  assert.ok(!existsSync("dist/Bardiya-Amiri-FA.pdf"));
+});
+test("Keep all project routes and interactive samples reachable", () => {
+  assert.equal(projects.length, 7);
+  for (const p of projects) {
+    const page = p.id + "-en.html";
+    assert.ok(read("work.html").includes('href="' + page + '"'));
+    assert.equal(read(page).includes('id="sample"'), p.url === "#sample");
+    if (p.demoTitle) assert.ok(read("playground.html").includes(p.name));
   }
 });
-for (const file of pages)
-  test(file + " has valid references and direction", () => {
-    const html = read("dist/" + file);
-    const fa = file === "fa.html" || file.endsWith("-fa.html");
+for (const file of routes)
+  test(file + " is prerendered with valid links and assets", () => {
+    const html = read(file);
+    assert.match(html, /<html lang="en"/);
+    assert.equal(html.match(/<h1[ >]/g)?.length, 1);
+    assert.match(html, /rel="canonical"/);
     assert.ok(
-      html.includes(fa ? 'lang="fa" dir="rtl"' : 'lang="en" dir="ltr"'),
+      read("sitemap.xml").includes(file === "index.html" ? ".io/</loc>" : file),
     );
-    assert.equal(html.match(/<h1>/g)?.length, 1);
-    assert.doesNotMatch(html, /onclick=|<script>|undefined|\{\{/);
+    assert.doesNotMatch(html, /undefined|NaN|fa\.html|[\u0600-\u06ff]/);
     for (const [, url] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
-      if (/^(https:|tel:|mailto:)/.test(url)) continue;
-      const [path, hash] = url.split("#");
-      const target = "dist/" + (path || file);
-      assert.ok(existsSync(target), target);
-      if (hash) assert.ok(read(target).includes('id="' + hash + '"'), url);
+      if (/^(https:|tel:|mailto:|data:)/.test(url)) continue;
+      const [path, id] = url.split("#");
+      const target = path === "/" ? "index.html" : path || file;
+      assert.ok(existsSync(join("dist", target)), target);
+      if (id) assert.ok(read(target).includes('id="' + id + '"'), url);
     }
   });

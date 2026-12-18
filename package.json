@@ -2,19 +2,28 @@
   "name": "bardiya-portfolio",
   "private": true,
   "type": "module",
-  "engines": {
-    "node": ">=22.14"
-  },
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "dev": "node scripts/dev.mjs",
-    "test": "npm run build && node --test",
-    "format": "prettier --write src scripts test package.json"
+    "dev": "vite --host 127.0.0.1 --port 8080 --strictPort",
+    "build": "tsc --noEmit && vite build && tsx scripts/render.tsx",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "format": "prettier --write src scripts test index.html"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "lucide-react": "^0.544.0",
+    "@fontsource-variable/manrope": "^5.2.5",
+    "@fontsource/caveat": "^5.2.5",
+    "three": "^0.180.0"
   },
   "devDependencies": {
-    "chokidar": "^6.0.1",
-    "handlebars": "^4.7.10",
-    "prettier": "^3.10.3",
-    "sirv": "^3.0.2"
+    "vite": "^7.2.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "@types/three": "^0.180.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/node": "^22",
+    "prettier": "^3.6.1"
   }
 }

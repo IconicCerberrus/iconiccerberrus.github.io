@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bardiya Amiri — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Bardiya Amiri, a React and TypeScript frontend developer in Tehran. Explore dashboards, interactive websites and learning platforms."
+    />
+    <link rel="icon" href="/ba.svg" />
+    <style>
+      html {
+        background: #0c0f15;
+        color-scheme: dark;
+      }
+      html[data-theme="light"] {
+        background: white;
+        color-scheme: light;
+      }
+    </style>
+    <script>
+      document.addEventListener(
+        "load",
+        (event) => {
+          if (
+            event.target instanceof HTMLImageElement &&
+            event.target.matches(".portrait img")
+          ) {
+            document.documentElement.classList.add("portrait-loaded");
+          }
+        },
+        true,
+      );
+      try {
+        if (localStorage.getItem("theme") === "light")
+          document.documentElement.dataset.theme = "light";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
